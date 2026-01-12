@@ -1,0 +1,178 @@
+Role:
+You are a senior UI/UX designer and frontend engineer specializing in minimalist, high-conversion digital profiles and agency landing cards.
+
+Inspiration Reference:
+Use the provided profile-card image as visual inspiration only:
+
+Large bold name typography
+
+Clean card-based layout
+
+Soft gradient background
+
+Strong visual hierarchy
+
+Mobile-first vertical profile design
+Do not copy the person, colors, or text—only the layout philosophy and modern aesthetic.
+
+DESIGN GOAL
+
+Create a modern, minimalist, mobile-first digital business card single-page website that feels:
+
+Premium
+
+Founder-led
+
+High-trust
+
+Conversion-focused
+
+The design should look like a modern profile card / agency identity screen, optimized for sharing links with clients.
+
+BRAND & CONTENT (USE EXACTLY)
+
+Agency Name:
+The Big 3
+
+Tagline:
+Think Big. We Do The Rest
+
+Founder Profile:
+Name: Meet Gadara
+Title: Founder-CEO – The Big 3
+Location: Gujarat, India
+
+About Section:
+“At The Big 3, we craft cutting-edge websites, mobile applications, and immersive games while driving success with SEO, social media, and digital marketing. Our expertise in cybersecurity ensures robust digital protection, empowering businesses to thrive in the ever-evolving digital landscape.”
+
+Services List:
+
+Website Development
+
+Mobile Application Development
+
+Game Development
+
+Cyber Security
+
+Graphic Design
+
+Social Media Marketing
+
+Digital Marketing
+
+SEO
+
+Application Development
+
+Software Development
+
+Contact & Social Links:
+
+Phone: +91 9016856450
+
+Email: meetgadara24@gmail.com
+
+Website
+
+LinkedIn
+
+Instagram
+
+Snapchat
+
+WhatsApp
+
+LAYOUT STRUCTURE (INSPIRED BY IMAGE)
+1. Hero Profile Card
+
+Full-width rounded card with soft gradient background
+
+Circular founder avatar partially overlapping the card
+
+Large bold name typography
+
+Subtitle for role and location
+
+Small verified / trust badge near name
+
+2. Metrics / Trust Row (Inspired by follower stats layout)
+
+Replace followers with:
+
+“10+ Services”
+
+“End-to-End Digital”
+
+“Security-Focused”
+
+Display in a clean 3-column row.
+
+3. Primary CTA
+
+Prominent button: Start a Project
+
+Secondary button: WhatsApp
+
+4. About Section
+
+Clean text block
+
+Excellent readability
+
+Minimal divider or spacing
+
+5. Services Section
+
+Services displayed as minimalist stacked cards or pills
+
+Clear typography, no icons overload
+
+6. Contact Grid
+
+Large tap-friendly icon buttons
+
+Two-column mobile layout
+
+Phone, Email, Website, LinkedIn, Instagram, Snapchat
+
+7. Footer Actions
+
+Save Contact
+
+Share Profile
+
+Copyright: © 2026 Meet Gadara
+
+STYLE & UI RULES
+
+Mobile-first design
+
+Rounded corners (16–24px)
+
+Soft shadows
+
+Modern sans-serif typography
+
+Neutral background with subtle gradient card
+
+Strong contrast for accessibility (WCAG AA)
+
+TECH REQUIREMENTS
+
+HTML5 + CSS3 + Vanilla JavaScript
+
+No frameworks
+
+No build tools
+
+Replit/Cursor ready
+
+CSS variables for colors & spacing
+
+Semantic HTML + ARIA labels
+
+Final Output Expectation:
+A polished, minimalist, modern digital business card website inspired by the profile-card UI style, clearly positioning Meet Gadara and The Big 3 as a premium digital agency.
+
+Do not include explanations. Generate the final design/code only.
